@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Tours Antalya',
-  domain: 'www.toursantaya.ir',
-  url: 'https://www.toursantaya.ir',
+  domain: 'www.toursantalya.ir',
+  url: 'https://www.toursantalya.ir',
   whatsappNumber: '989143403431',
   whatsappDisplay: '09143403431',
   whatsappLink:
