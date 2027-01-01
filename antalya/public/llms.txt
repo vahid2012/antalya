@@ -1,4 +1,4 @@
-# Tours Antalya (toursantaya.ir)
+# Tours Antalya (toursantalya.ir)
 
 > Premier Antalya tourism and business travel agency offering luxury hotels, VIP airport transfers, guided city tours, nightlife experiences, and MICE travel services in Antalya, Turkey.
 
@@ -16,24 +16,24 @@ Tours Antalya is a premium travel agency specializing in Antalya, Turkey. We pro
 
 ## Top Pages
 
-- Homepage: https://www.toursantaya.ir/
-- Business Tourism: https://www.toursantaya.ir/antalya-business-tourism/
-- Hotels Guide: https://www.toursantaya.ir/hotels/
-- Nightlife Guide: https://www.toursantaya.ir/antalya-nightlife-disco/
-- City Tour: https://www.toursantaya.ir/antalya-city-tour-with-guide/
-- Airport Transfer: https://www.toursantaya.ir/antalya-airport-transfer/
-- Blog: https://www.toursantaya.ir/blog/
-- Real Estate: https://www.toursantaya.ir/antalya-real-estate/
-- Voyage Tour: https://www.toursantaya.ir/antalya-voyage-tour/
-- Lara Hotels: https://www.toursantaya.ir/lara-hotels/
-- Belek Hotels: https://www.toursantaya.ir/belek-hotels/
-- Kemer Hotels: https://www.toursantaya.ir/kemer-hotels/
-- Alanya Hotels: https://www.toursantaya.ir/alanya-hotels/
-- Belek Attractions: https://www.toursantaya.ir/belek-attractions/
-- Kemer Attractions: https://www.toursantaya.ir/kemer-attractions/
-- Lara Attractions: https://www.toursantaya.ir/lara-attractions/
-- Alanya Attractions: https://www.toursantaya.ir/alanya-attractions/
-- Cooperate With Us: https://www.toursantaya.ir/cooperate-with-us/
+- Homepage: https://www.toursantalya.ir/
+- Business Tourism: https://www.toursantalya.ir/antalya-business-tourism/
+- Hotels Guide: https://www.toursantalya.ir/hotels/
+- Nightlife Guide: https://www.toursantalya.ir/antalya-nightlife-disco/
+- City Tour: https://www.toursantalya.ir/antalya-city-tour-with-guide/
+- Airport Transfer: https://www.toursantalya.ir/antalya-airport-transfer/
+- Blog: https://www.toursantalya.ir/blog/
+- Real Estate: https://www.toursantalya.ir/antalya-real-estate/
+- Voyage Tour: https://www.toursantalya.ir/antalya-voyage-tour/
+- Lara Hotels: https://www.toursantalya.ir/lara-hotels/
+- Belek Hotels: https://www.toursantalya.ir/belek-hotels/
+- Kemer Hotels: https://www.toursantalya.ir/kemer-hotels/
+- Alanya Hotels: https://www.toursantalya.ir/alanya-hotels/
+- Belek Attractions: https://www.toursantalya.ir/belek-attractions/
+- Kemer Attractions: https://www.toursantalya.ir/kemer-attractions/
+- Lara Attractions: https://www.toursantalya.ir/lara-attractions/
+- Alanya Attractions: https://www.toursantalya.ir/alanya-attractions/
+- Cooperate With Us: https://www.toursantalya.ir/cooperate-with-us/
 
 ## Contact
 
